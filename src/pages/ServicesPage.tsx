@@ -88,10 +88,12 @@ export function ServicesPage({ onOpenQuote }: ServicesPageProps) {
             </div>
 
             <div className={`${idx % 2 === 1 ? 'lg:col-start-1' : ''}`}>
-              <div className="rounded-2xl overflow-hidden shadow-2xl border-4 border-gray-100 group">
+              <div className="rounded-2xl overflow-hidden shadow-2xl border-4 border-gray-100 group bg-slate-200">
                 <img
                   src={service.image}
                   alt={service.title}
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-[380px] object-cover group-hover:scale-105 transition-transform duration-500"
                 />
               </div>

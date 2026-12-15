@@ -51,11 +51,13 @@ export function HomePage({ setCurrentPage, onOpenQuote }: HomePageProps) {
       {/* Hero Section */}
       <section className="relative min-h-[90vh] flex items-center justify-center bg-[#091524] text-white overflow-hidden">
         {/* Background Image with Gradient Overlay */}
-        <div className="absolute inset-0 z-0">
+        <div className="absolute inset-0 z-0 bg-slate-900">
           <img
             src="/public/assets/aistudio/IMG-20261215-WA0013_14b86b07.jpg"
             alt="Endurance Steel Industrial Operations"
-            className="w-full h-full object-cover object-center opacity-30 transform scale-105 animate-pulse duration-10000"
+            loading="eager"
+            fetchPriority="high"
+            className="w-full h-full object-cover object-center opacity-30 transform scale-105 duration-10000"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-[#0b1d30] via-[#0b1d30]/90 to-transparent"></div>
           <div className="absolute inset-0 bg-gradient-to-t from-[#0b1d30] via-transparent to-black/60"></div>
@@ -171,10 +173,12 @@ export function HomePage({ setCurrentPage, onOpenQuote }: HomePageProps) {
             </div>
 
             <div className="relative">
-              <div className="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-white">
+              <div className="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-white bg-slate-200">
                 <img
                   src="/public/assets/aistudio/IMG-20261215-WA0015_a3fa8d79.jpg"
                   alt="Industrial Steel Cutting & Fabrication in Ibadan"
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-[450px] object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#102A43]/80 via-transparent to-transparent flex flex-col justify-end p-6 text-white">
@@ -213,10 +217,12 @@ export function HomePage({ setCurrentPage, onOpenQuote }: HomePageProps) {
                 key={service.id}
                 className="bg-white rounded-2xl overflow-hidden border border-gray-200/80 shadow-lg hover:shadow-2xl transition-all duration-300 flex flex-col group"
               >
-                <div className="relative h-56 overflow-hidden">
+                <div className="relative h-56 overflow-hidden bg-slate-200">
                   <img
                     src={service.image}
                     alt={service.title}
+                    loading="lazy"
+                    decoding="async"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent"></div>
@@ -344,10 +350,12 @@ export function HomePage({ setCurrentPage, onOpenQuote }: HomePageProps) {
                 key={proj.id}
                 className="bg-white rounded-2xl overflow-hidden shadow-lg border border-gray-200 group flex flex-col"
               >
-                <div className="relative h-64 overflow-hidden">
+                <div className="relative h-64 overflow-hidden bg-slate-200">
                   <img
                     src={proj.image}
                     alt={proj.title}
+                    loading="lazy"
+                    decoding="async"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
                   <div className="absolute top-4 left-4 bg-[#102A43] text-white text-xs font-bold px-3 py-1 rounded-full shadow">

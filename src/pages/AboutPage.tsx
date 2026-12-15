@@ -52,10 +52,12 @@ export function AboutPage() {
           </div>
 
           <div className="space-y-6">
-            <div className="rounded-2xl overflow-hidden shadow-2xl border-4 border-gray-100">
+            <div className="rounded-2xl overflow-hidden shadow-2xl border-4 border-gray-100 bg-slate-200">
               <img
                 src="/public/assets/aistudio/IMG-20261215-WA0014_78b33542.jpg"
                 alt="Crane and Structural Steel Trusses"
+                loading="lazy"
+                decoding="async"
                 className="w-full h-[320px] object-cover"
               />
             </div>
