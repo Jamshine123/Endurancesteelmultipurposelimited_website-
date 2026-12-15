@@ -24,7 +24,7 @@ export function ProjectsPage() {
   // New project form state
   const [newTitle, setNewTitle] = useState('');
   const [newCategory, setNewCategory] = useState<ProjectItem['category']>('Storage Tanks');
-  const [newImage, setNewImage] = useState('/public/assets/aistudio/IMG-20261215-WA0009_5f0cd702.jpg');
+  const [newImage, setNewImage] = useState('/assets/aistudio/IMG-20261215-WA0009_5f0cd702.jpg');
   const [newDesc, setNewDesc] = useState('');
   const [newClient, setNewClient] = useState('');
   const [newSpecs, setNewSpecs] = useState('');
@@ -295,14 +295,14 @@ export function ProjectsPage() {
                   onChange={(e) => setNewImage(e.target.value)}
                   className="w-full px-3 py-2 rounded-xl border border-gray-300 focus:ring-2 focus:ring-[#F28C28] outline-none text-sm bg-white"
                 >
-                  <option value="/public/assets/aistudio/IMG-20261215-WA0009_5f0cd702.jpg">Truck Body Fabrication (WA0009)</option>
-                  <option value="/public/assets/aistudio/IMG-20261215-WA0010_97254713.jpg">Nipco Gas Tank (WA0010)</option>
-                  <option value="/public/assets/aistudio/IMG-20261215-WA0011_e9570732.jpg">Fuel Tanker Rear View (WA0011)</option>
-                  <option value="/public/assets/aistudio/IMG-20261215-WA0012_bbf6f6cf.jpg">Nipco Gas Tank Build (WA0012)</option>
-                  <option value="/public/assets/aistudio/IMG-20261215-WA0014_78b33542.jpg">Crane Steel Truss (WA0014)</option>
-                  <option value="/public/assets/aistudio/IMG-20261215-WA0015_a3fa8d79.jpg">Beam Cutting Workshop (WA0015)</option>
-                  <option value="/public/assets/aistudio/IMG-20261215-WA0016_ce5a9980.jpg">Blue Haulage Truck (WA0016)</option>
-                  <option value="/public/assets/aistudio/IMG-20261215-WA0018_97adb372.jpg">Water Tower Storage (WA0018)</option>
+                  <option value="/assets/aistudio/IMG-20261215-WA0009_5f0cd702.jpg">Truck Body Fabrication (WA0009)</option>
+                  <option value="/assets/aistudio/IMG-20261215-WA0010_97254713.jpg">Nipco Gas Tank (WA0010)</option>
+                  <option value="/assets/aistudio/IMG-20261215-WA0011_e9570732.jpg">Fuel Tanker Rear View (WA0011)</option>
+                  <option value="/assets/aistudio/IMG-20261215-WA0012_bbf6f6cf.jpg">Nipco Gas Tank Build (WA0012)</option>
+                  <option value="/assets/aistudio/IMG-20261215-WA0014_78b33542.jpg">Crane Steel Truss (WA0014)</option>
+                  <option value="/assets/aistudio/IMG-20261215-WA0015_a3fa8d79.jpg">Beam Cutting Workshop (WA0015)</option>
+                  <option value="/assets/aistudio/IMG-20261215-WA0016_ce5a9980.jpg">Blue Haulage Truck (WA0016)</option>
+                  <option value="/assets/aistudio/IMG-20261215-WA0018_97adb372.jpg">Water Tower Storage (WA0018)</option>
                 </select>
               </div>
 

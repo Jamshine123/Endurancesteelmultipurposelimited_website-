@@ -53,7 +53,7 @@ export function HomePage({ setCurrentPage, onOpenQuote }: HomePageProps) {
         {/* Background Image with Gradient Overlay */}
         <div className="absolute inset-0 z-0 bg-slate-900">
           <img
-            src="/public/assets/aistudio/IMG-20261215-WA0013_14b86b07.jpg"
+            src="/assets/aistudio/IMG-20261215-WA0013_14b86b07.jpg"
             alt="Endurance Steel Industrial Operations"
             loading="eager"
             fetchPriority="high"
@@ -175,7 +175,7 @@ export function HomePage({ setCurrentPage, onOpenQuote }: HomePageProps) {
             <div className="relative">
               <div className="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-white bg-slate-200">
                 <img
-                  src="/public/assets/aistudio/IMG-20261215-WA0015_a3fa8d79.jpg"
+                  src="/assets/aistudio/IMG-20261215-WA0015_a3fa8d79.jpg"
                   alt="Industrial Steel Cutting & Fabrication in Ibadan"
                   loading="lazy"
                   decoding="async"
